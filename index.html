@@ -33,7 +33,7 @@ background:linear-gradient(112deg,#16264d38 0 26%,#16264d14 38%,#fff0 41%,#fffff
 .hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#0c1322}
 .shot{--w:max(100vw,177.8svh);position:absolute;top:0;left:50%;width:var(--w);aspect-ratio:16/9;margin-left:calc(var(--w)/-2);transform-origin:50% 40%;will-change:transform}
 .shot img{position:absolute;inset:0 0 auto;width:100%;height:auto}
-.word{position:absolute;inset:0;font-size:calc(var(--w)*.176);font-weight:500;letter-spacing:-.065em;line-height:1;color:var(--cream);pointer-events:none}
+.word{position:absolute;inset:0;font-size:min(calc(var(--w)*.176),calc((50vw - var(--w)*.054 - 18px)/2.22));font-weight:500;letter-spacing:-.065em;line-height:1;color:var(--cream);pointer-events:none}
   .word span{position:absolute;top:.26em;white-space:nowrap}.word .a{right:56.2%}.word .b{left:55.4%}
 .word i{display:block;font-style:normal}.js .word i{animation:up 1.5s .15s var(--out) both}.js .word .b i{animation-delay:.28s}
 @keyframes up{from{transform:translateY(75%);opacity:0}}
